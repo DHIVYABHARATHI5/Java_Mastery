@@ -1,0 +1,8 @@
+# Used only when deploying from a Git repository (drag-and-drop of dist/ ignores it).
+# In Netlify set "Base directory" to: frontend
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
