@@ -47,6 +47,18 @@ import { association } from './m2-association'
 import { aggregation } from './m2-aggregation'
 import { composition } from './m2-composition'
 import { isAAndHasARelationships } from './m2-is-a-and-has-a-relationships'
+import { string } from './m3-string'
+import { stringPool } from './m3-string-pool'
+import { stringImmutability } from './m3-string-immutability'
+import { stringVsStringBuilderVsStringBuffer } from './m3-string-vs-stringbuilder-vs-stringbuffer'
+import { importantStringMethods } from './m3-important-string-methods'
+import { arrays } from './m3-arrays'
+import { oneDimensionalArrays } from './m3-one-dimensional-arrays'
+import { twoDimensionalArrays } from './m3-two-dimensional-arrays'
+import { jaggedArrays } from './m3-jagged-arrays'
+import { arraySorting } from './m3-array-sorting'
+import { searchingAlgorithms } from './m3-searching-algorithms'
+import { arrayBasedCodingProblems } from './m3-array-based-coding-problems'
 
 // Register every completed lesson here. Topics without an entry show the "content coming" state.
 export const LESSONS: Record<string, Lesson> = Object.fromEntries(
@@ -99,5 +111,17 @@ export const LESSONS: Record<string, Lesson> = Object.fromEntries(
     aggregation,
     composition,
     isAAndHasARelationships,
+    string,
+    stringPool,
+    stringImmutability,
+    stringVsStringBuilderVsStringBuffer,
+    importantStringMethods,
+    arrays,
+    oneDimensionalArrays,
+    twoDimensionalArrays,
+    jaggedArrays,
+    arraySorting,
+    searchingAlgorithms,
+    arrayBasedCodingProblems,
   ].map((l) => [l.slug, l]),
 )
