@@ -59,6 +59,34 @@ import { jaggedArrays } from './m3-jagged-arrays'
 import { arraySorting } from './m3-array-sorting'
 import { searchingAlgorithms } from './m3-searching-algorithms'
 import { arrayBasedCodingProblems } from './m3-array-based-coding-problems'
+import { whatIsCollectionsFramework } from './m4-what-is-collections-framework'
+import { collectionVsCollections } from './m4-collection-vs-collections'
+import { listInterface } from './m4-list'
+import { arrayList } from './m4-arraylist'
+import { linkedList } from './m4-linkedlist'
+import { vector } from './m4-vector'
+import { stack } from './m4-stack'
+import { setInterface } from './m4-set'
+import { hashSet } from './m4-hashset'
+import { linkedHashSet } from './m4-linkedhashset'
+import { treeSet } from './m4-treeset'
+import { queueInterface } from './m4-queue'
+import { priorityQueue } from './m4-priorityqueue'
+import { deque } from './m4-deque'
+import { mapInterface } from './m4-map'
+import { hashMap } from './m4-hashmap'
+import { linkedHashMap } from './m4-linkedhashmap'
+import { treeMap } from './m4-treemap'
+import { hashtable } from './m4-hashtable'
+import { comparable } from './m4-comparable'
+import { comparator } from './m4-comparator'
+import { iterator } from './m4-iterator'
+import { listIterator } from './m4-listiterator'
+import { failFastVsFailSafe } from './m4-fail-fast-vs-fail-safe'
+import { internalWorkingOfHashMap } from './m4-internal-working-of-hashmap'
+import { internalWorkingOfArrayList } from './m4-internal-working-of-arraylist'
+import { internalWorkingOfHashSet } from './m4-internal-working-of-hashset'
+import { timeComplexityOfCollections } from './m4-time-complexity-of-collections'
 
 // Register every completed lesson here. Topics without an entry show the "content coming" state.
 export const LESSONS: Record<string, Lesson> = Object.fromEntries(
@@ -123,5 +151,33 @@ export const LESSONS: Record<string, Lesson> = Object.fromEntries(
     arraySorting,
     searchingAlgorithms,
     arrayBasedCodingProblems,
+    whatIsCollectionsFramework,
+    collectionVsCollections,
+    listInterface,
+    arrayList,
+    linkedList,
+    vector,
+    stack,
+    setInterface,
+    hashSet,
+    linkedHashSet,
+    treeSet,
+    queueInterface,
+    priorityQueue,
+    deque,
+    mapInterface,
+    hashMap,
+    linkedHashMap,
+    treeMap,
+    hashtable,
+    comparable,
+    comparator,
+    iterator,
+    listIterator,
+    failFastVsFailSafe,
+    internalWorkingOfHashMap,
+    internalWorkingOfArrayList,
+    internalWorkingOfHashSet,
+    timeComplexityOfCollections,
   ].map((l) => [l.slug, l]),
 )
