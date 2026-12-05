@@ -87,6 +87,20 @@ import { internalWorkingOfHashMap } from './m4-internal-working-of-hashmap'
 import { internalWorkingOfArrayList } from './m4-internal-working-of-arraylist'
 import { internalWorkingOfHashSet } from './m4-internal-working-of-hashset'
 import { timeComplexityOfCollections } from './m4-time-complexity-of-collections'
+import { whatIsAnException } from './m5-what-is-an-exception'
+import { exceptionHierarchy } from './m5-exception-hierarchy'
+import { errorVsException } from './m5-error-vs-exception'
+import { checkedExceptions } from './m5-checked-exceptions'
+import { uncheckedExceptions } from './m5-unchecked-exceptions'
+import { tryBlock } from './m5-try'
+import { catchBlock } from './m5-catch'
+import { finallyBlock } from './m5-finally'
+import { throwKeyword } from './m5-throw'
+import { throwsKeyword } from './m5-throws'
+import { customExceptions } from './m5-custom-exceptions'
+import { multipleCatchBlocks } from './m5-multiple-catch-blocks'
+import { tryWithResources } from './m5-try-with-resources'
+import { realTimeExceptionHandling } from './m5-real-time-exception-handling'
 
 // Register every completed lesson here. Topics without an entry show the "content coming" state.
 export const LESSONS: Record<string, Lesson> = Object.fromEntries(
@@ -179,5 +193,19 @@ export const LESSONS: Record<string, Lesson> = Object.fromEntries(
     internalWorkingOfArrayList,
     internalWorkingOfHashSet,
     timeComplexityOfCollections,
+    whatIsAnException,
+    exceptionHierarchy,
+    errorVsException,
+    checkedExceptions,
+    uncheckedExceptions,
+    tryBlock,
+    catchBlock,
+    finallyBlock,
+    throwKeyword,
+    throwsKeyword,
+    customExceptions,
+    multipleCatchBlocks,
+    tryWithResources,
+    realTimeExceptionHandling,
   ].map((l) => [l.slug, l]),
 )
