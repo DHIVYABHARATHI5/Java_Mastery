@@ -163,6 +163,18 @@ import { switchExpressions } from './m8-switch-expressions'
 import { textBlocks } from './m8-text-blocks'
 import { virtualThreads } from './m8-virtual-threads'
 import { modernJavaCodingPractices } from './m8-modern-java-coding-practices'
+import { whatIsJdbc } from './m9-what-is-jdbc'
+import { jdbcArchitecture } from './m9-jdbc-architecture'
+import { jdbcDrivers } from './m9-jdbc-drivers'
+import { connection } from './m9-connection'
+import { statement } from './m9-statement'
+import { preparedStatement } from './m9-preparedstatement'
+import { callableStatement } from './m9-callablestatement'
+import { resultSet } from './m9-resultset'
+import { crudOperations } from './m9-crud-operations'
+import { transactionManagement } from './m9-transaction-management'
+import { commitAndRollback } from './m9-commit-and-rollback'
+import { connectionPooling } from './m9-connection-pooling'
 
 // Register every completed lesson here. Topics without an entry show the "content coming" state.
 export const LESSONS: Record<string, Lesson> = Object.fromEntries(
@@ -331,5 +343,17 @@ export const LESSONS: Record<string, Lesson> = Object.fromEntries(
     textBlocks,
     virtualThreads,
     modernJavaCodingPractices,
+    whatIsJdbc,
+    jdbcArchitecture,
+    jdbcDrivers,
+    connection,
+    statement,
+    preparedStatement,
+    callableStatement,
+    resultSet,
+    crudOperations,
+    transactionManagement,
+    commitAndRollback,
+    connectionPooling,
   ].map((l) => [l.slug, l]),
 )
