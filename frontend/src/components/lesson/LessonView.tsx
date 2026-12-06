@@ -90,16 +90,20 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
 
       {lesson.syntax && (
         <Section id="syntax" icon={<Sparkles size={22} />} title="Syntax">
-          <CodeBlock code={lesson.syntax.code} title="syntax" language={lesson.syntax.code.startsWith('#') ? 'bash' : 'java'} />
+          <CodeBlock code={lesson.syntax.code} title="syntax" language={lesson.syntax.language ?? (lesson.syntax.code.startsWith('#') ? 'bash' : 'java')} />
           {lesson.syntax.note && <p className="mt-3 flex gap-2 rounded-lg bg-sky-50 p-3 text-sm text-sky-900"><Lightbulb size={16} className="mt-0.5 shrink-0" />{lesson.syntax.note}</p>}
         </Section>
       )}
 
-      <Section id="example" icon={<PlayCircle size={22} />} title={`Java example: ${lesson.example.title}`}>
+      <Section id="example" icon={<PlayCircle size={22} />} title={`${lesson.example.language === 'sql' ? 'SQL' : 'Java'} example: ${lesson.example.title}`}>
         <p className="mb-3 text-sm text-slate-500">Click an explanation on the right to highlight its line(s) in the code.</p>
         <div className="grid gap-4 xl:grid-cols-[1.2fr_1fr]">
           <div className="space-y-3">
-            <CodeBlock code={lesson.example.code} highlightLines={hlLines} runnable title={`${lesson.example.code.match(/class (\w+)/)?.[1] ?? 'Main'}.java`} />
+            {lesson.example.language === 'sql' ? (
+              <CodeBlock code={lesson.example.code} highlightLines={hlLines} language="sql" title="example.sql" />
+            ) : (
+              <CodeBlock code={lesson.example.code} highlightLines={hlLines} runnable title={`${lesson.example.code.match(/class (\w+)/)?.[1] ?? 'Main'}.java`} />
+            )}
             {lesson.example.output && (
               <div className="rounded-xl bg-ink-900 p-4 font-mono text-sm text-emerald-300">
                 <div className="mb-1 text-xs text-slate-400">Output</div>

@@ -36,8 +36,12 @@ export interface LineNote {
   text: string
 }
 
+export type CodeLanguage = 'java' | 'sql' | 'bash'
+
 export interface CodeExample {
   title: string
+  /** Defaults to 'java'. 'sql' examples show SQL highlighting and no Java "Try it" button. */
+  language?: CodeLanguage
   code: string
   output?: string
   lineByLine?: LineNote[]
@@ -77,7 +81,7 @@ export interface Lesson {
   /** Step 4 */
   internal: string[]
   /** Step 5 */
-  syntax?: { code: string; note?: string }
+  syntax?: { code: string; note?: string; language?: CodeLanguage }
   /** Steps 6 – main program with line-by-line notes */
   example: CodeExample
   /** Step 7 – execution step by step */

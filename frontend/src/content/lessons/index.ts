@@ -175,6 +175,21 @@ import { crudOperations } from './m9-crud-operations'
 import { transactionManagement } from './m9-transaction-management'
 import { commitAndRollback } from './m9-commit-and-rollback'
 import { connectionPooling } from './m9-connection-pooling'
+import { databaseFundamentals } from './m10-database-fundamentals'
+import { tablesAndRelationships } from './m10-tables-and-relationships'
+import { primaryAndForeignKeys } from './m10-primary-and-foreign-keys'
+import { selectStatement } from './m10-select'
+import { insertStatement } from './m10-insert'
+import { updateStatement } from './m10-update'
+import { deleteStatement } from './m10-delete'
+import { joins } from './m10-joins'
+import { groupBy } from './m10-group-by'
+import { having } from './m10-having'
+import { subqueries } from './m10-subqueries'
+import { indexes } from './m10-indexes'
+import { storedProcedures } from './m10-stored-procedures'
+import { sqlTransactions } from './m10-transactions'
+import { sqlInterviewQuestions } from './m10-sql-interview-questions'
 
 // Register every completed lesson here. Topics without an entry show the "content coming" state.
 export const LESSONS: Record<string, Lesson> = Object.fromEntries(
@@ -355,5 +370,20 @@ export const LESSONS: Record<string, Lesson> = Object.fromEntries(
     transactionManagement,
     commitAndRollback,
     connectionPooling,
+    databaseFundamentals,
+    tablesAndRelationships,
+    primaryAndForeignKeys,
+    selectStatement,
+    insertStatement,
+    updateStatement,
+    deleteStatement,
+    joins,
+    groupBy,
+    having,
+    subqueries,
+    indexes,
+    storedProcedures,
+    sqlTransactions,
+    sqlInterviewQuestions,
   ].map((l) => [l.slug, l]),
 )
