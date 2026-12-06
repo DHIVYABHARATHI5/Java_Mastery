@@ -126,6 +126,32 @@ import { staticMethodsInInterfaces } from './m6-static-methods-in-interfaces'
 import { dateAndTimeApi } from './m6-date-and-time-api'
 import { collectors } from './m6-collectors'
 import { parallelStreams } from './m6-parallel-streams'
+import { multithreading } from './m7-multithreading'
+import { threadLifecycle } from './m7-thread-lifecycle'
+import { threadClass } from './m7-thread-class'
+import { runnableInterface } from './m7-runnable-interface'
+import { callableAndFuture } from './m7-callable-and-future'
+import { synchronization } from './m7-synchronization'
+import { locks } from './m7-locks'
+import { deadlock } from './m7-deadlock'
+import { raceConditions } from './m7-race-conditions'
+import { executorService } from './m7-executorservice'
+import { threadPools } from './m7-thread-pools'
+import { volatileKeyword } from './m7-volatile-keyword'
+import { atomicClasses } from './m7-atomic-classes'
+import { javaMemoryModel } from './m7-java-memory-model'
+import { garbageCollection } from './m7-garbage-collection'
+import { jvmMemoryArchitecture } from './m7-jvm-memory-architecture'
+import { stackVsHeap } from './m7-stack-vs-heap'
+import { classLoader } from './m7-classloader'
+import { reflectionApi } from './m7-reflection-api'
+import { serialization } from './m7-serialization'
+import { deserialization } from './m7-deserialization'
+import { generics } from './m7-generics'
+import { annotations } from './m7-annotations'
+import { enumType } from './m7-enum'
+import { innerClasses } from './m7-inner-classes'
+import { nestedClasses } from './m7-nested-classes'
 
 // Register every completed lesson here. Topics without an entry show the "content coming" state.
 export const LESSONS: Record<string, Lesson> = Object.fromEntries(
@@ -257,5 +283,31 @@ export const LESSONS: Record<string, Lesson> = Object.fromEntries(
     dateAndTimeApi,
     collectors,
     parallelStreams,
+    multithreading,
+    threadLifecycle,
+    threadClass,
+    runnableInterface,
+    callableAndFuture,
+    synchronization,
+    locks,
+    deadlock,
+    raceConditions,
+    executorService,
+    threadPools,
+    volatileKeyword,
+    atomicClasses,
+    javaMemoryModel,
+    garbageCollection,
+    jvmMemoryArchitecture,
+    stackVsHeap,
+    classLoader,
+    reflectionApi,
+    serialization,
+    deserialization,
+    generics,
+    annotations,
+    enumType,
+    innerClasses,
+    nestedClasses,
   ].map((l) => [l.slug, l]),
 )
