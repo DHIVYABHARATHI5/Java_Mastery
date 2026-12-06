@@ -1,8 +1,10 @@
-# Used only when deploying from a Git repository (drag-and-drop of dist/ ignores it).
-# In Netlify set "Base directory" to: frontend
+# Deploy with the Netlify CLI from this folder (npx netlify deploy --build --prod),
+# or from Git with Netlify's "Base directory" set to: frontend
+# Drag-and-drop of dist/ does NOT include the login edge function.
 [build]
   command = "npm run build"
   publish = "dist"
+  edge_functions = "netlify/edge-functions"
 
 [build.environment]
   NODE_VERSION = "20"
