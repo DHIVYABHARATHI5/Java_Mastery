@@ -152,6 +152,17 @@ import { annotations } from './m7-annotations'
 import { enumType } from './m7-enum'
 import { innerClasses } from './m7-inner-classes'
 import { nestedClasses } from './m7-nested-classes'
+import { java11Features } from './m8-java-11-features'
+import { java17Features } from './m8-java-17-features'
+import { java21Features } from './m8-java-21-features'
+import { varKeyword } from './m8-var-keyword'
+import { records } from './m8-records'
+import { sealedClasses } from './m8-sealed-classes'
+import { patternMatching } from './m8-pattern-matching'
+import { switchExpressions } from './m8-switch-expressions'
+import { textBlocks } from './m8-text-blocks'
+import { virtualThreads } from './m8-virtual-threads'
+import { modernJavaCodingPractices } from './m8-modern-java-coding-practices'
 
 // Register every completed lesson here. Topics without an entry show the "content coming" state.
 export const LESSONS: Record<string, Lesson> = Object.fromEntries(
@@ -309,5 +320,16 @@ export const LESSONS: Record<string, Lesson> = Object.fromEntries(
     enumType,
     innerClasses,
     nestedClasses,
+    java11Features,
+    java17Features,
+    java21Features,
+    varKeyword,
+    records,
+    sealedClasses,
+    patternMatching,
+    switchExpressions,
+    textBlocks,
+    virtualThreads,
+    modernJavaCodingPractices,
   ].map((l) => [l.slug, l]),
 )
