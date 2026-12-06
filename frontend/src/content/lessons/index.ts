@@ -190,6 +190,19 @@ import { indexes } from './m10-indexes'
 import { storedProcedures } from './m10-stored-procedures'
 import { sqlTransactions } from './m10-transactions'
 import { sqlInterviewQuestions } from './m10-sql-interview-questions'
+import { webApplicationFundamentals } from './m11-web-application-fundamentals'
+import { clientServerArchitecture } from './m11-client-server-architecture'
+import { http } from './m11-http'
+import { httpMethods } from './m11-http-methods'
+import { requestAndResponse } from './m11-request-and-response'
+import { servletLifecycle } from './m11-servlet-lifecycle'
+import { servletArchitecture } from './m11-servlet-architecture'
+import { jsp } from './m11-jsp'
+import { jspLifecycle } from './m11-jsp-lifecycle'
+import { sessionManagement } from './m11-session-management'
+import { cookies } from './m11-cookies'
+import { filters } from './m11-filters'
+import { listeners } from './m11-listeners'
 
 // Register every completed lesson here. Topics without an entry show the "content coming" state.
 export const LESSONS: Record<string, Lesson> = Object.fromEntries(
@@ -385,5 +398,18 @@ export const LESSONS: Record<string, Lesson> = Object.fromEntries(
     storedProcedures,
     sqlTransactions,
     sqlInterviewQuestions,
+    webApplicationFundamentals,
+    clientServerArchitecture,
+    http,
+    httpMethods,
+    requestAndResponse,
+    servletLifecycle,
+    servletArchitecture,
+    jsp,
+    jspLifecycle,
+    sessionManagement,
+    cookies,
+    filters,
+    listeners,
   ].map((l) => [l.slug, l]),
 )
