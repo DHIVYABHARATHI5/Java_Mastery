@@ -101,6 +101,31 @@ import { customExceptions } from './m5-custom-exceptions'
 import { multipleCatchBlocks } from './m5-multiple-catch-blocks'
 import { tryWithResources } from './m5-try-with-resources'
 import { realTimeExceptionHandling } from './m5-real-time-exception-handling'
+import { lambdaExpressions } from './m6-lambda-expressions'
+import { functionalInterfaces } from './m6-functional-interfaces'
+import { predicate } from './m6-predicate'
+import { functionInterface } from './m6-function'
+import { consumer } from './m6-consumer'
+import { supplier } from './m6-supplier'
+import { methodReferences } from './m6-method-references'
+import { constructorReferences } from './m6-constructor-references'
+import { streamApi } from './m6-stream-api'
+import { filterOperation } from './m6-filter'
+import { mapOperation } from './m6-map'
+import { flatMapOperation } from './m6-flatmap'
+import { sortedOperation } from './m6-sorted'
+import { distinctOperation } from './m6-distinct'
+import { limitOperation } from './m6-limit'
+import { skipOperation } from './m6-skip'
+import { reduceOperation } from './m6-reduce'
+import { collectOperation } from './m6-collect'
+import { forEachOperation } from './m6-foreach'
+import { optional } from './m6-optional'
+import { defaultMethods } from './m6-default-methods'
+import { staticMethodsInInterfaces } from './m6-static-methods-in-interfaces'
+import { dateAndTimeApi } from './m6-date-and-time-api'
+import { collectors } from './m6-collectors'
+import { parallelStreams } from './m6-parallel-streams'
 
 // Register every completed lesson here. Topics without an entry show the "content coming" state.
 export const LESSONS: Record<string, Lesson> = Object.fromEntries(
@@ -207,5 +232,30 @@ export const LESSONS: Record<string, Lesson> = Object.fromEntries(
     multipleCatchBlocks,
     tryWithResources,
     realTimeExceptionHandling,
+    lambdaExpressions,
+    functionalInterfaces,
+    predicate,
+    functionInterface,
+    consumer,
+    supplier,
+    methodReferences,
+    constructorReferences,
+    streamApi,
+    filterOperation,
+    mapOperation,
+    flatMapOperation,
+    sortedOperation,
+    distinctOperation,
+    limitOperation,
+    skipOperation,
+    reduceOperation,
+    collectOperation,
+    forEachOperation,
+    optional,
+    defaultMethods,
+    staticMethodsInInterfaces,
+    dateAndTimeApi,
+    collectors,
+    parallelStreams,
   ].map((l) => [l.slug, l]),
 )
